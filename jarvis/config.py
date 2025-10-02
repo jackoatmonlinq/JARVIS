@@ -30,7 +30,7 @@ class Settings(BaseSettings):
     redis_url: str = Field("redis://localhost:6379/0", description="Redis URL for task queue")
 
     # GitHub Configuration
-    github_repo: str = Field("jackoatmon/JARVIS", description="GitHub repository")
+    github_repo: str = Field("jackoatmonlinq/JARVIS", description="GitHub repository")
 
     # Email Configuration
     smtp_server: str = Field("smtp.gmail.com", description="SMTP server")

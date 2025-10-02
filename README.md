@@ -42,7 +42,7 @@ A comprehensive AI assistant system with deep research, coding, and task automat
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/jackoatmon/JARVIS.git
+git clone https://github.com/jackoatmonlinq/JARVIS.git
 cd JARVIS
 ```
 
